@@ -1,0 +1,30 @@
+# Emacs
+
+# Ignore emacs temporary files
+*~
+\#*\#
+.\#*
+*.elc
+*.eld
+
+# Specific files and directories
+
+bookmarks
+ido.last
+kkcrc
+racket-mode
+session.*
+projects
+projectile.cache
+
+elpa/
+games/
+org/
+site-lisp/
+tmp/
+transient/
+url/cookies/
+yas/
+
+# Yow!
+etc/yow.lines
